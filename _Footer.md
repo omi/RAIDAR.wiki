@@ -1,0 +1,1 @@
+RAIDAR is a Music Licensing Platform designed BY students, FOR students, and built by Berklee and MIT Connection Science.
