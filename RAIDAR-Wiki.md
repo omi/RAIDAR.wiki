@@ -1,9 +1,7 @@
-Welcome to the RAIDAR wiki!
-
  RAIDAR is a direct creator to consumer music licensing solution that empowers Berklee students to begin building sustainable careers on their own terms via:
 
 * Monetizing their musical works while retaining ownership of their songs.
-* Learning about the intellectual property through active engagement.
+* Learning about intellectual property through active engagement.
 * Determining the value of their work by placing it in a free market.
 * Connecting with other creators that want to license their music for audiovisual works such as film, video games, and VR.
 
