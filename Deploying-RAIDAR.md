@@ -1,37 +1,34 @@
-raidar documentation
-Requirements
+# raidar documentation
 
-python 3.x virtualenv awscli
-configure AWS cli
+## Requirements
+python 3.x
+virtualenv
+awscli
 
-    aws configure
+### configure AWS cli
 
-    follow the prompts and you will be set
+> aws configure
 
-RAIDAR API
+- follow the prompts and you will be set
 
-    Create your Virtual Environment
+## RAIDAR API
+- Create your Virtual Environment
+> python3 -m venv raidar
 
-    python3 -m venv raidar
+- start your python virtual env
+> source raidar/bin/activate
 
-    start your python virtual env
+- install third party packages
+> pip install -r requirements.txt
 
-    source raidar/bin/activate
+- running the application locally
+> python run.py
 
-    install third-party packages
 
-    pip install -r requirements.txt
-
-    running the application locally
-
-    python run.py
-
-deploying the application
-
-    zappa deploy <dev | production>
+# deploying the application
+> zappa deploy <dev | production>
 
 for RAIDAR as it is today, we do not need to re-deploy this application, we just need to update it
-update application
 
-    zappa update <dev | production>
-
+# update application
+> zappa update <dev | production>
