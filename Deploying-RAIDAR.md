@@ -18,17 +18,29 @@ awscli
 - start your python virtual env
 > source raidar/bin/activate
 
-- install third party packages
-> pip install -r requirements.txt
+- install third-party packages
+> python -m pip install -r requirements.txt
 
 - running the application locally
 > python run.py
 
 
-# deploying the application
-> zappa deploy <dev | production>
+# Deployment
+
+This will rely on the Zappa Settings file for the configuration on where the application is deployed.
+
+This only has to be done initially for the project to be deployed the first time:
+
+> zappa deploy <environment>
 
 for RAIDAR as it is today, we do not need to re-deploy this application, we just need to update it
 
 # update application
-> zappa update <dev | production>
+
+As updates are made, the following command will deploy to Dev or Production
+
+## Update Development
+> zappa update dev
+
+## Update Production
+> zappa update production
